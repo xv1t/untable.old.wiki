@@ -1,3 +1,6 @@
+# Idea
+Online edit information in the table style with full edit GUI way
+
 # Requirements
 `jQuery`, `Bootstrap Twitter 4`
 
