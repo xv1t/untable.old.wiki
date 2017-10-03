@@ -1,3 +1,18 @@
+Columns is a array ob objects in the `cols` key of options
+```javascript
+var options = {
+  cols: [
+    { /* column */ },
+    { /* column */ },
+    { /* column */ },
+    { /* column */ },
+    { /* column */ }
+ ]
+};
+
+$('selector').untable( options );
+```
+
 # Main column properties
 ```javascript
 {
