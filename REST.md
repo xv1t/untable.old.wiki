@@ -17,7 +17,8 @@ GET       | *
 GET       |
 
 # Addons data to the request
-See a `rest.data` property object. Is a custom object for you choice
+See a `rest.data` property object. Is a custom object for you choice. 
+This data always send to you REST service.
 For example for `CakePHP3` add contain models
 ```javascript
 {
@@ -31,3 +32,6 @@ For example for `CakePHP3` add contain models
   }
 }
 ```
+
+# Response data
+Responce data is a `JSON` object.
