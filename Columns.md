@@ -25,6 +25,22 @@ $('selector').untable( options );
   visible : true,
 }
 ```
+# Data types
+Default `type` of column is `string`
+
+Default sizes of types
+
+Data type | width | align | control                
+----------|-------|-------|-----------------------------
+default   | 200   | left  | `<input type="text">`
+string    |       |       |  
+integer   | 100   | right | `<input type="number">`
+boolean   |       | center| `<input type="checkbox">`
+unselect  |       |       | `[unselect object]`
+
+# Editable column
+For editing data in the column set the property `editable` to `true`. Defaultly `editable` is `false`
+
 # Filtering options
 Default `filter` is `true`
 ```javascript
