@@ -54,10 +54,22 @@ Example JSON response
 ```javascript
 {
   data: [
-    {id: 1, name: 'Soros', disabled: false},
-    {id: 2, name: 'Krecket', disabled: false},
-    {id: 3, name: 'Moncheel', disabled: false},
-    {id: 4, name: 'Koopche', disabled: true}
+    {id: 1, name: 'Soros', disabled: false, old: 16, born: '1990-01-12'},
+    {id: 2, name: 'Krecket', disabled: false, old: 16, born: '1990-03-02'},
+    {id: 3, name: 'Moncheel', disabled: false, old: 16, born: '1990-02-15'},
+    {id: 4, name: 'Koopche', disabled: true, old: 16, born: '1990-04-08'}
+  ]
+}
+```
+
+For shis simple collection of objects columns are:
+```javascript
+{
+  'cols': [
+    { field: 'name', editable: true },
+    { field: 'disabled', type: 'boolean' },
+    { field: 'old', type: 'integer', editable: true },
+    { field: 'born', type: 'date', editable: true },
   ]
 }
 ```
