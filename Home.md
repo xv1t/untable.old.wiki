@@ -13,7 +13,14 @@ In the JS code
 ```javascript
 $(function(){
   var options = {
-    cols: [],
+{
+  'cols': [
+    { field: 'name', editable: true },
+    { field: 'disabled', type: 'boolean' },
+    { field: 'old', type: 'integer', editable: true },
+    { field: 'born', type: 'date', editable: true },
+  ]
+}
     rest: {
       url: '/myapp/controller/rest/',
       data: {
