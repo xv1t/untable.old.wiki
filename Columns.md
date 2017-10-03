@@ -1,13 +1,13 @@
 # Main column properties
 ```javascript
 {
-  field: 'name',
-  label: 'Name',
-  type : 'string', //default 'string'
-  align: 'left',   // 'center', 'right',
-  width: 200,      //default 200
+  field   : 'name',
+  label   : 'Name',
+  type    : 'string', //default 'string'
+  align   : 'left',   // 'center', 'right',
+  width   : 200,      //default 200
   editable: true,
-  visible: true,
+  visible : true,
 }
 ```
 # Filtering options
