@@ -83,6 +83,12 @@ Default `filter` is `true`
   filterField: undefined, //real field name for remote query
 }
 ```
+For complex or big or joined tables SQL queries set full field, for example
+```javascript
+{
+  filterField: 'Companies.name'
+}
+```
 
 ```javascript
 cols = [
